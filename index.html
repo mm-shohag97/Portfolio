@@ -1,0 +1,1589 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Md. Shohag Mia | Portfolio</title>
+
+    <style>
+
+        /* ==============================
+           1. BASIC CSS
+        ============================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        ul {
+            list-style: none;
+        }
+
+
+        /* ==============================
+           2. NAVBAR
+        ============================== */
+
+        header {
+            background-color: #ffffff;
+            width: 100%;
+            padding: 15px 8%;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 26px;
+            font-weight: bold;
+            color: #2563eb;
+        }
+
+        .logo span {
+            color: #222;
+        }
+
+        .navbar ul {
+            display: flex;
+            gap: 25px;
+        }
+
+        .navbar ul li a {
+            color: #333;
+            font-size: 15px;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        .navbar ul li a:hover {
+            color: #2563eb;
+        }
+
+
+        /* ==============================
+           3. HOME SECTION
+        ============================== */
+
+        .home {
+            min-height: 100vh;
+            padding: 130px 10% 70px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            background-color: #ffffff;
+        }
+
+        .home-content {
+            max-width: 600px;
+        }
+
+        .home-content h4 {
+            color: #2563eb;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .home-content h1 {
+            font-size: 48px;
+            color: #222;
+            margin-bottom: 10px;
+        }
+
+        .home-content h2 {
+            font-size: 25px;
+            color: #2563eb;
+            margin-bottom: 20px;
+        }
+
+        .home-content p {
+            font-size: 15px;
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        .home-image img {
+            width: 280px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid #2563eb;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background-color: #2563eb;
+            color: #ffffff;
+            border-radius: 5px;
+            font-size: 14px;
+            font-weight: bold;
+            transition: 0.3s;
+            margin-right: 10px;
+        }
+
+        .btn:hover {
+            background-color: #1d4ed8;
+            transform: translateY(-3px);
+        }
+
+
+        /* ==============================
+           4. COMMON SECTION TITLE
+        ============================== */
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-title h2 {
+            font-size: 32px;
+            color: #222;
+            margin-bottom: 10px;
+        }
+
+        .section-title h2 span {
+            color: #2563eb;
+        }
+
+        .section-title p {
+            color: #777;
+            font-size: 14px;
+        }
+
+
+        /* ==============================
+           5. ABOUT SECTION
+        ============================== */
+
+        .about {
+            padding: 90px 10%;
+            background-color: #f5f7fa;
+        }
+
+        .about-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 50px;
+        }
+
+        .about-image img {
+            width: 250px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .about-content {
+            max-width: 600px;
+        }
+
+        .about-content h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+            color: #222;
+        }
+
+        .about-content p {
+            font-size: 15px;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .about-info p {
+            margin: 8px 0;
+        }
+
+        .about-info strong {
+            color: #222;
+        }
+
+
+        /* ==============================
+           6. EDUCATION SECTION
+        ============================== */
+
+        .education {
+            padding: 90px 10%;
+            background-color: #ffffff;
+        }
+
+        .education-container {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .education-box {
+            padding: 25px;
+            background-color: #f5f7fa;
+            border-left: 4px solid #2563eb;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .education-box:hover {
+            transform: translateX(5px);
+        }
+
+        .education-box h3 {
+            font-size: 20px;
+            color: #2563eb;
+            margin-bottom: 10px;
+        }
+
+        .education-box h4 {
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .education-box p {
+            color: #666;
+            font-size: 14px;
+        }
+
+
+        /* ==============================
+           7. PROFESSIONAL TRAINING SECTION
+        ============================== */
+
+        .training {
+            padding: 90px 10%;
+            background-color: #ffffff;
+        }
+
+        .training-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .training-box {
+            background-color: #f5f7fa;
+            padding: 25px;
+            border-radius: 8px;
+            border-left: 4px solid #2563eb;
+            transition: 0.3s;
+        }
+
+        .training-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+        }
+
+        .training-box h3 {
+            color: #2563eb;
+            font-size: 19px;
+            margin-bottom: 10px;
+        }
+
+        .training-box h4 {
+            color: #333;
+            font-size: 15px;
+            margin-bottom: 10px;
+        }
+
+        .training-box span {
+            display: inline-block;
+            color: #1d4ed8;
+            background-color: #dbeafe;
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-size: 12px;
+            margin-bottom: 12px;
+        }
+
+        .training-box p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.7;
+        }
+
+
+        /* ==============================
+           8. SKILLS SECTION
+        ============================== */
+
+        .skills {
+            padding: 90px 10%;
+            background-color: #f5f7fa;
+        }
+
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .skill-box {
+            background-color: #ffffff;
+            padding: 30px 20px;
+            text-align: center;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+            transition: 0.3s;
+        }
+
+        .skill-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .skill-box h3 {
+            color: #2563eb;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .skill-box p {
+            font-size: 13px;
+            color: #777;
+        }
+
+
+        /* ==============================
+           9. SKILL PROGRESS
+        ============================== */
+
+        .progress-container {
+            max-width: 800px;
+            margin: 40px auto 0;
+        }
+
+        .progress-item {
+            margin-bottom: 20px;
+        }
+
+        .progress-item h4 {
+            margin-bottom: 8px;
+            color: #333;
+        }
+
+        .progress-bar {
+            width: 100%;
+            height: 10px;
+            background-color: #ddd;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .progress {
+            height: 100%;
+            background-color: #2563eb;
+            border-radius: 10px;
+        }
+
+
+        /* ==============================
+           10. PROJECT SECTION
+        ============================== */
+
+        .projects {
+            padding: 90px 10%;
+            background-color: #ffffff;
+        }
+
+        .project-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+
+        .project-box {
+            background-color: #f5f7fa;
+            padding: 25px;
+            border-radius: 8px;
+            border-bottom: 3px solid #2563eb;
+            transition: 0.3s;
+        }
+
+        .project-box:hover {
+            transform: translateY(-5px);
+        }
+
+        .project-box h3 {
+            color: #2563eb;
+            font-size: 19px;
+            margin-bottom: 15px;
+        }
+
+        .project-box p {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .project-box a {
+            color: #2563eb;
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+
+        /* ==============================
+           11. EXPERIENCE SECTION
+        ============================== */
+
+        .experience {
+            padding: 90px 10%;
+            background-color: #f5f7fa;
+        }
+
+        .experience-container {
+            max-width: 800px;
+            margin: auto;
+        }
+
+        .experience-box {
+            background-color: #ffffff;
+            padding: 25px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #2563eb;
+        }
+
+        .experience-box h3 {
+            color: #2563eb;
+            margin-bottom: 10px;
+        }
+
+        .experience-box p {
+            color: #666;
+            font-size: 14px;
+        }
+
+
+        /* ==============================
+           12. SERVICES SECTION
+        ============================== */
+
+        .services {
+            padding: 90px 10%;
+            background-color: #ffffff;
+        }
+
+        .services-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .service-box {
+            padding: 30px;
+            text-align: center;
+            background-color: #f5f7fa;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        .service-box:hover {
+            background-color: #2563eb;
+            color: #ffffff;
+        }
+
+        .service-box h3 {
+            margin-bottom: 12px;
+            font-size: 19px;
+        }
+
+        .service-box p {
+            font-size: 14px;
+            color: #777;
+        }
+
+        .service-box:hover p {
+            color: #ffffff;
+        }
+
+
+        /* ==============================
+           13. CONTACT SECTION
+        ============================== */
+
+        .contact {
+            padding: 90px 10%;
+            background-color: #f5f7fa;
+        }
+
+        .contact-container {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .contact-info {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .contact-info h3 {
+            font-size: 23px;
+            margin-bottom: 20px;
+        }
+
+        .contact-info p {
+            color: #666;
+            margin-bottom: 15px;
+            font-size: 14px;
+        }
+
+        .contact-form {
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 13px;
+            margin-bottom: 15px;
+            border: 1px solid #ddd;
+            outline: none;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            border-color: #2563eb;
+        }
+
+        .contact-form textarea {
+            height: 130px;
+            resize: vertical;
+        }
+
+        .contact-form button {
+            border: none;
+            cursor: pointer;
+        }
+
+
+        /* ==============================
+           14. SOCIAL MEDIA
+        ============================== */
+
+        .social-links {
+            margin-top: 20px;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .social-links a {
+            display: inline-block;
+            padding: 10px 15px;
+            color: #ffffff;
+            background-color: #2563eb;
+            border-radius: 5px;
+            font-size: 13px;
+            transition: 0.3s;
+        }
+
+        .social-links a:hover {
+            background-color: #1d4ed8;
+        }
+
+
+        /* ==============================
+           15. FOOTER
+        ============================== */
+
+        footer {
+            padding: 30px 10%;
+            background-color: #222;
+            color: #ffffff;
+            text-align: center;
+        }
+
+        footer p {
+            font-size: 13px;
+            color: #ccc;
+        }
+
+        footer a {
+            color: #60a5fa;
+        }
+
+
+        /* ==============================
+           15. RESPONSIVE DESIGN
+        ============================== */
+
+        @media(max-width: 992px) {
+
+            .home-content h1 {
+                font-size: 38px;
+            }
+
+            .skills-container,
+            .project-container,
+            .services-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+        }
+
+
+        @media(max-width: 768px) {
+
+            header {
+                padding: 15px 5%;
+            }
+
+            .navbar {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .navbar ul {
+                gap: 12px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .navbar ul li a {
+                font-size: 12px;
+            }
+
+            .home {
+                flex-direction: column-reverse;
+                text-align: center;
+                padding-top: 170px;
+            }
+
+            .home-content h1 {
+                font-size: 35px;
+            }
+
+            .home-image img {
+                width: 200px;
+                height: 200px;
+            }
+
+            .about-container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .about-image img {
+                width: 200px;
+                height: 230px;
+            }
+
+        }
+
+
+        @media(max-width: 500px) {
+
+            .skills-container,
+            .project-container,
+            .services-container {
+                grid-template-columns: 1fr;
+            }
+
+            .home-content h1 {
+                font-size: 30px;
+            }
+
+            .home-content h2 {
+                font-size: 20px;
+            }
+
+            .section-title h2 {
+                font-size: 27px;
+            }
+
+            .btn {
+                padding: 10px 15px;
+                font-size: 12px;
+            }
+
+            .contact-container {
+                flex-direction: column;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- ==============================
+         NAVIGATION BAR
+    ============================== -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <h2 class="logo">
+                Md. Shohag<span> Mia</span>
+            </h2>
+
+            <ul>
+
+                <li>
+                    <a href="#home">Home</a>
+                </li>
+
+                <li>
+                    <a href="#about">About</a>
+                </li>
+
+                <li>
+                    <a href="#education">Education</a>
+                </li>
+
+                <li>
+                    <a href="#skills">Skills</a>
+                </li>
+
+                <li>
+                    <a href="#projects">Projects</a>
+                </li>
+
+                <li>
+                    <a href="#contact">Contact</a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- ==============================
+         HOME SECTION
+    ============================== -->
+
+    <section class="home" id="home">
+
+        <div class="home-content">
+
+            <h4>Hello, Welcome!</h4>
+
+            <h1>
+                I'm Md. Shohag Mia
+            </h1>
+
+            <h2>
+                Mathematics Graduate
+            </h2>
+
+            <p>
+                I am a passionate learner interested in
+                technology, programming and web development.
+                I enjoy solving problems and learning
+                new things every day.
+            </p>
+
+            <a href="#contact" class="btn">
+                Contact Me
+            </a>
+
+            <a href="./Md. Shohag Mia,.pdf" class="btn" download>
+                Download CV
+            </a>
+
+        </div>
+
+
+        <div class="home-image">
+
+            <img src="./image.jpg" alt="My Profile Photo">
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==============================
+         ABOUT SECTION
+    ============================== -->
+
+    <section class="about" id="about">
+
+        <div class="section-title">
+
+            <h2>
+                About <span>Me</span>
+            </h2>
+
+            <p>
+                Know something about me
+            </p>
+
+        </div>
+
+
+        <div class="about-container">
+
+            <div class="about-image">
+
+                <img src="./image.jpg" alt="About Me">
+
+            </div>
+
+
+            <div class="about-content">
+
+                <h3>
+                    I am Md. Shohag Mia
+                </h3>
+
+                <p>
+                    I am from Dhaka Udyan, Dhaka, Bangladesh.
+                    I completed my graduation in Mathematics
+                    from National University of Bangladesh in 2023.
+                </p>
+
+                <p>
+                    I have a strong interest in programming,
+                    web development and modern technology.
+                    I always try to improve my knowledge and skills.
+                </p>
+
+
+                <div class="about-info">
+
+                    <p>
+                        <strong>Name:</strong>
+                        Md. Shohag Mia
+                    </p>
+
+                    <p>
+                        <strong>Location:</strong>
+                        House# 02, Road# 01, Turag Housing(Dhaka Udyan), Adabor, Mohammadpur, Dhaka 1207
+                    </p>
+
+                    <p>
+                        <strong>Degree:</strong>
+                        BSc Hon's in Mathematics
+                    </p>
+
+                    <p>
+                        <strong>Interest:</strong>
+                        Web Development
+                    </p>
+
+                    <p>
+                        <strong>Hobby:</strong>
+                        Travaling, Eating
+                    </p>
+                    
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==============================
+         EDUCATION SECTION
+    ============================== -->
+
+    <section class="education" id="education">
+
+        <div class="section-title">
+
+            <h2>
+                My <span>Education</span>
+            </h2>
+
+            <p>
+                My academic qualifications
+            </p>
+
+        </div>
+
+
+        <div class="education-container">
+
+
+            <div class="education-box">
+
+                <h3>
+                    Bachelor of Science (Hon's)
+                </h3>
+
+                <h4>
+                    Mathematics
+                </h4>
+
+                <p>
+                    Institution: Alhaj Mockbul Hossain Degree College
+                </p>
+
+                <p>
+                    University: National University of Bangladesh
+                </p>
+
+                <p>
+                    Passing Year: 2023
+                </p>
+
+                <p>
+                    CGPA: 3.17 out of 4.00
+                </p>
+
+            </div>
+
+
+
+            <div class="education-box">
+
+                <h3>
+                    Higher Secondary Certificate
+                </h3>
+
+                <h4>
+                    Genarel Education
+                </h4>
+
+                <p>
+                    Institution: Dhaka Udyan Government College
+                </p>
+
+                <p>
+                    Board: Dhaka
+                </p>
+
+                <p>
+                    Group: Science 
+                </p>
+
+                <p>
+                    Passing Year: 2019
+                </p>
+
+                <p>
+                    GPA: 2.92 out of 5.00
+                </p>
+
+            </div>
+
+            <div class="education-box">
+
+                <h3>
+                    Secondary School Certificate (Vocational)
+                </h3>
+
+                <h4>
+                    Genarel Electrical Works <br> Technical Education
+
+                </h4>
+
+                <p>
+                    Institution: Mission Polly School & Technical College
+                </p>
+
+                <p>
+                    Board: Bangladesh Technical Education Board
+                </p>
+
+                 <p>
+                    GPA: 4.75 out of 5.00
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+        <!-- PROFESSIONAL TRAINING SECTION -->
+    <section class="training" id="training">
+
+        <div class="section-title">
+            <h2>Professional <span>Training</span></h2>
+            <p>My professional courses and training programs</p>
+        </div>
+
+        <div class="training-container">
+
+            <div class="training-box">
+                <h3>Quality Control Management</h3>
+                <h4>
+                    Bangladesh German Technical Training Centre (BGTTC)
+                </h4>
+                <span>Duration: 4 Months</span>
+                <p>
+                   Quality Control Management
+                </p>
+            </div>
+
+            <div class="training-box">
+                <h3>IsDB Scholarship Program</h3>
+                <h4>Dafodil International Academy</h4>
+                <span>Duration: 8.5 Months</span>
+                <p>
+                    Cross-Platform Apps Using ASP.NET, Angular, React & MAUI
+                </p>
+            </div>
+
+            <div class="training-box">
+                <h3>Office Application</h3>
+                <h4>Turag National School</h4>
+                <span>Computer Skills</span>
+                <p>
+                    MS Word, MS Excel and PowerPoint
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+
+
+
+
+    <!-- ==============================
+         SKILLS SECTION
+    ============================== -->
+
+    <section class="skills" id="skills">
+
+        <div class="section-title">
+
+            <h2>
+                My <span>Skills</span>
+            </h2>
+
+            <p>
+                My technical and professional skills
+            </p>
+
+        </div>
+
+
+        <div class="skills-container">
+
+
+            <div class="skill-box">
+
+                <h3>HTML</h3>
+
+                <p>
+                    HyperText Markup Language
+                </p>
+
+            </div>
+
+
+
+            <div class="skill-box">
+
+                <h3>CSS</h3>
+
+                <p>
+                    Cascading Style Sheets
+                </p>
+
+            </div>
+
+
+
+            <div class="skill-box">
+
+                <h3>C# Programming</h3>
+
+                <p>
+                    Object Oriented Programming
+                </p>
+
+            </div>
+
+
+
+            <div class="skill-box">
+
+                <h3>MS Word</h3>
+
+                <p>
+                    Documentation and Formatting
+                </p>
+
+            </div>
+
+            <div class="skill-box">
+
+                <h3>MS Excel</h3>
+
+                <p>
+                    Data Entry and Management
+                </p>
+
+            </div>
+
+
+
+            <div class="skill-box">
+
+                <h3>Problem Solving</h3>
+
+                <p>
+                    Analytical Thinking
+                </p>
+
+            </div>
+
+
+        </div>
+
+        <!-- Skill Progress Bars -->
+
+        <div class="progress-container">
+
+
+            <div class="progress-item">
+
+                <h4>HTML</h4>
+
+                <div class="progress-bar">
+
+                    <div class="progress"
+                         style="width: 80%;">
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="progress-item">
+
+                <h4>CSS</h4>
+
+                <div class="progress-bar">
+
+                    <div class="progress"
+                         style="width: 70%;">
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="progress-item">
+
+                <h4>C#</h4>
+
+                <div class="progress-bar">
+
+                    <div class="progress"
+                         style="width: 60%;">
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+    <!-- ==============================
+         PROJECT SECTION
+    ============================== -->
+
+    <section class="projects" id="projects">
+
+        <div class="section-title">
+
+            <h2>
+                My <span>Projects</span>
+            </h2>
+
+            <p>
+                Some of my recent projects
+            </p>
+
+        </div>
+
+
+        <div class="project-container">
+
+
+            <div class="project-box">
+
+                <h3>
+                    Personal Portfolio
+                </h3>
+
+                <p>
+                    A responsive personal portfolio website
+                    developed using HTML and CSS.
+                </p>
+
+                <a href="#home">
+                    View Project
+                </a>
+
+            </div>
+
+
+
+            <div class="project-box">
+
+                <h3>
+                    BMR Calculator
+                </h3>
+
+                <p>
+                    A C# based application for calculating
+                    Basal Metabolic Rate.
+                </p>
+
+                <a href="#contact">
+                    View Project
+                </a>
+
+            </div>
+
+
+
+            <div class="project-box">
+
+                <h3>
+                    School Management System
+                </h3>
+
+                <p>
+                    A console application developed
+                    using Microsoft Visual C#.
+                </p>
+
+                <a href="#contact">
+                    View Project
+                </a>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==============================
+         EXPERIENCE SECTION
+    ============================== -->
+
+    <section class="experience" id="experience">
+
+        <div class="section-title">
+
+            <h2>
+                My <span>Experience</span>
+            </h2>
+
+            <p>
+                My professional background
+            </p>
+
+        </div>
+
+
+        <div class="experience-container">
+
+
+            <div class="experience-box">
+
+                <h3>
+                    Quality Inspector
+                </h3>
+
+                <p>
+                    Garments Industry
+                </p>
+
+                <p>
+                    Experience: 3 Years
+                </p>
+
+                <p>
+                    Responsibilities included quality
+                    inspection, identifying defects and
+                    maintaining product quality standards.
+                </p>
+
+            </div>
+
+
+            <div class="experience-box">
+
+                <h3>
+                    Assistant Teacher
+                </h3>
+
+                <p>
+                    Lotus Collegiate School
+                </p>
+
+                <p>
+                    Experience: 2 Years
+                </p>
+
+                <p>
+                   As a Mathematics Teacher for Grades 6 to 10, the core responsibilities include delivering clear curriculum instruction in algebra, geometry, and arithmetic, breaking down complex formulas into easy-to-understand logic, assessing student progress through quizzes and exams, providing constructive feedback to improve problem-solving skills, and maintaining a disciplined, supportive classroom environment that fosters analytical reasoning.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==============================
+         SERVICES SECTION
+    ============================== -->
+
+    <section class="services" id="services">
+
+        <div class="section-title">
+
+            <h2>
+                My <span>Interests</span>
+            </h2>
+
+            <p>
+                Areas I want to explore and develop
+            </p>
+
+        </div>
+
+
+        <div class="services-container">
+
+
+            <div class="service-box">
+
+                <h3>
+                    Web Development
+                </h3>
+
+                <p>
+                    Creating modern and responsive websites.
+                </p>
+
+            </div>
+
+
+
+            <div class="service-box">
+
+                <h3>
+                    Programming
+                </h3>
+
+                <p>
+                    Learning programming and software development.
+                </p>
+
+            </div>
+
+
+
+            <div class="service-box">
+
+                <h3>
+                    Data Science
+                </h3>
+
+                <p>
+                    Exploring data analysis and technology.
+                </p>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+
+
+    <!-- ==============================
+         CONTACT SECTION
+    ============================== -->
+
+    <section class="contact" id="contact">
+
+        <div class="section-title">
+
+            <h2>
+                Contact <span>Me</span>
+            </h2>
+
+            <p>
+                Feel free to contact me
+            </p>
+
+        </div>
+
+
+        <div class="contact-container">
+
+
+            <div class="contact-info">
+
+                <h3>
+                    Get In Touch
+                </h3>
+
+                <p>
+                    Address: Dhaka Udyan, Dhaka, Bangladesh
+                </p>
+
+                <p>
+                    Email: mm.shohag97@gmail.com
+                </p>
+
+                <p>
+                    Phone: +880 1625-617774 <br>
+                    Whatsapp: +880 1516-098230
+                </p>
+
+
+                <div class="social-links">
+
+                    <a href="https://www.facebook.com/mm.shohag97/"
+                       target="_blank">
+                        Facebook
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/mshohag97/"
+                       target="_blank">
+                        LinkedIn
+                    </a>
+
+                    <a href="https://https://github.com/MShohagm/"
+                       target="_blank">
+                        GitHub
+                    </a>
+
+                      <a href="https://www.instagram.com/mm.shohag_97/"
+                       target="_blank">
+                        Instagram
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <div class="contact-form">
+
+                <form action="mailto:your-email@example.com"
+                      method="post"
+                      enctype="text/plain">
+
+                    <input
+                        type="text"
+                        name="name"
+                        placeholder="Your Name"
+                        required
+                    >
+
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="Your Email"
+                        required
+                    >
+
+                    <input
+                        type="text"
+                        name="subject"
+                        placeholder="Subject"
+                    >
+
+                    <textarea
+                        name="message"
+                        placeholder="Write Your Message"
+                        required>
+                    </textarea>
+
+                    <button type="submit" class="btn">
+                        Send Message
+                    </button>
+
+                </form>
+
+            </div>
+
+
+        </div>
+
+    </section>
+
+    <!-- ==============================
+         FOOTER SECTION
+    ============================== -->
+
+    <footer>
+
+        <p>
+            Copyright &copy; 2026
+            Md. Shohag Mia.
+            All Rights Reserved.
+        </p>
+
+        <p>
+            <a href="#home">
+                Back to Top ↑
+            </a>
+        </p>
+    </footer>
+</body>
+</html>
